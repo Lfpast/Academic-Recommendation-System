@@ -1,4 +1,4 @@
-# Enhanced Academic Recommendation System Using Multimodal Heterogeneous Graphs and GraphRAG 
+# Academic Recommendation System Using Multimodal Heterogeneous Graphs and GraphRAG 
 
 ## Purpose
 This project aims to build an academic recommender and retrieval system based on heterogeneous graph neural networks (HAN) and GraphRAG (Graph Retrieval-Augmented Generation). It integrates Neo4j graph database, HAN model training, and LLM-powered retrieval to provide advanced recommendations and context-aware academic search.
